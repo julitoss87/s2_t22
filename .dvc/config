@@ -1,0 +1,6 @@
+[core]
+    remote = aws-remore
+['remote "fuentelocal"']
+    url = /tmp/dvcstore
+['remote "aws-remore"']
+    url = s3://japl-dvcstore
